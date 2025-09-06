@@ -1,0 +1,114 @@
+div.gallery{
+    width: 30%;
+    margin: 5px;
+    border: 1px solid black;
+    float: left;
+}
+
+div.gallery img{
+    width: 100%;
+    /* height: auto; */
+}
+.gallery:hover{
+    border: 1px solid navy;
+    background-color: lightblue;
+}
+p{
+    background-color: #090979;
+    text-align: center;
+    color: white;
+    width: 400px;
+    height: 25px;
+    margin-left: 50px;
+    border-radius: 25px;
+    border: 3px solid black;
+}
+h1{
+    font-style:inherit;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body{
+    background-color: #75b1bd;
+    background-image: url("../images/bag-logo-gold.png");
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-attachment: fixed;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+a:hover{
+    color: red;
+} */
+/* h1{
+    color: white;
+    background-color: #090979;
+    border: 5px solid black;margin-left: 10px;
+    padding: 15px 50px 15px 50px;
+    text-align: center;
+    
+}
+a:active{
+    color: chartreuse;
+}
+
+
+h2{
+    margin-left: 10px;
+    color: black;
+    background-color: aqua;
+    border: 3px double black;
+    padding: 5px 50px 5px 50px;
+    text-align: center;
+} */
+p{
+    margin-right: 50px;
+}
+
+.one{
+    border: solid black;
+    border-radius: 10px;
+    background-color: bisque;
+}
